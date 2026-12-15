@@ -78,12 +78,12 @@ https://doi.org/10.3389/fpls.2022.909768
 # Default is the consensus tree with branchlengths in units of time
 ft_tree()
 #> 
-#> Phylogenetic tree with 6410 tips and 6409 internal nodes.
+#> Phylogenetic tree with 6644 tips and 6643 internal nodes.
 #> 
 #> Tip labels:
-#>   Acrostichum_danaeifolium, Acrostichum_speciosum, Acrostichum_aureum, Ceratopteris_richardii, Ceratopteris_cornuta, Ceratopteris_pteridoides, ...
+#>   Acrostichum_danaeifolium, Acrostichum_aureum, Acrostichum_speciosum, Ceratopteris_thalictroides, Ceratopteris_chingii, Ceratopteris_pteridoides, ...
 #> Node labels:
-#>   100/100, 100/100, 100, 100/100, 100/100, 100/100, ...
+#>   100/100, 100/100, 100/100, 100/100, 100/100, 100/100, ...
 #> 
 #> Rooted; includes branch length(s).
 ```

@@ -36,12 +36,12 @@ library(ftolr)
 # Default: consensus tree with branchlengths in units of time
 ft_tree()
 #> 
-#> Phylogenetic tree with 6410 tips and 6409 internal nodes.
+#> Phylogenetic tree with 6644 tips and 6643 internal nodes.
 #> 
 #> Tip labels:
-#>   Acrostichum_danaeifolium, Acrostichum_speciosum, Acrostichum_aureum, Ceratopteris_richardii, Ceratopteris_cornuta, Ceratopteris_pteridoides, ...
+#>   Acrostichum_danaeifolium, Acrostichum_aureum, Acrostichum_speciosum, Ceratopteris_thalictroides, Ceratopteris_chingii, Ceratopteris_pteridoides, ...
 #> Node labels:
-#>   100/100, 100/100, 100, 100/100, 100/100, 100/100, ...
+#>   100/100, 100/100, 100/100, 100/100, 100/100, 100/100, ...
 #> 
 #> Rooted; includes branch length(s).
 
@@ -52,12 +52,12 @@ ft_tree(
   drop_og = TRUE
 ) 
 #> 
-#> Phylogenetic tree with 6392 tips and 6391 internal nodes.
+#> Phylogenetic tree with 6626 tips and 6625 internal nodes.
 #> 
 #> Tip labels:
-#>   Acrostichum_danaeifolium, Acrostichum_speciosum, Acrostichum_aureum, Ceratopteris_richardii, Ceratopteris_cornuta, Ceratopteris_pteridoides, ...
+#>   Acrostichum_danaeifolium, Acrostichum_aureum, Acrostichum_speciosum, Ceratopteris_thalictroides, Ceratopteris_chingii, Ceratopteris_pteridoides, ...
 #> Node labels:
-#>   100/100, 100/100, 100/100, 100/100, 90/100, 100/100, ...
+#>   100/100, 100/100, 100/100, 100, 100/100, 98/100, ...
 #> 
 #> Rooted; includes branch length(s).
 ```
@@ -72,9 +72,9 @@ alignment) or a list.
 
 # Default: aligned Sanger sequences
 ft_seqs()
-#> 6411 DNA sequences in binary format stored in a matrix.
+#> 6645 DNA sequences in binary format stored in a matrix.
 #> 
-#> All sequences of same length: 13166 
+#> All sequences of same length: 13130 
 #> 
 #> Labels:
 #> Acrostichum_danaeifolium
@@ -86,15 +86,15 @@ ft_seqs()
 #> ...
 #> 
 #> More than 10 million bases: not printing base composition.
-#> (Total: 84.41 Mb)
+#> (Total: 87.25 Mb)
 
 # Unaligned rbcL
 ft_seqs(loci = "rbcL", aligned = FALSE)
-#> 5592 DNA sequences in binary format stored in a list.
+#> 5833 DNA sequences in binary format stored in a list.
 #> 
-#> Mean sequence length: 1263.151 
-#>    Shortest sequence: 214 
-#>     Longest sequence: 1428 
+#> Mean sequence length: 1223.626 
+#>    Shortest sequence: 141 
+#>     Longest sequence: 1425 
 #> 
 #> Labels:
 #> Acrostichum_danaeifolium
@@ -107,8 +107,8 @@ ft_seqs(loci = "rbcL", aligned = FALSE)
 #> 
 #> Base composition:
 #>     a     c     g     t 
-#> 0.267 0.216 0.251 0.266 
-#> (Total: 7.06 Mb)
+#> 0.267 0.216 0.251 0.265 
+#> (Total: 7.14 Mb)
 ```
 
 ### FTOL data version
@@ -120,7 +120,7 @@ data](https://github.com/fernphy/ftol_data) included in `ftolr` with
 ``` r
 
 ft_data_ver()
-#> [1] "1.10.0"
+#> [1] "1.10.1"
 ```
 
 ## Citing
