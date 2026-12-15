@@ -19,7 +19,7 @@ ft_data_ver <- function(what = "ftol") {
     msg = "'what' must be a character vector of length 1")
   switch(
     what,
-    ftol = "1.10.0",
+    ftol = "1.10.1",
     gb = "274",
     cutoff = "2026-10-04",
     "'what' must be one of 'ftol', 'gb', or 'cutoff'"
