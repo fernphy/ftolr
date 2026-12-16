@@ -41,7 +41,7 @@ ft_tree()
 #> Tip labels:
 #>   Acrostichum_danaeifolium, Acrostichum_aureum, Acrostichum_speciosum, Ceratopteris_thalictroides, Ceratopteris_chingii, Ceratopteris_pteridoides, ...
 #> Node labels:
-#>   100/100, 100/100, 100/100, 100/100, 100/100, 100/100, ...
+#>   100, 100, 100, 100, 100, 100, ...
 #> 
 #> Rooted; includes branch length(s).
 
@@ -120,7 +120,7 @@ data](https://github.com/fernphy/ftol_data) included in `ftolr` with
 ``` r
 
 ft_data_ver()
-#> [1] "1.10.1"
+#> [1] "1.10.2"
 ```
 
 ## Citing
